@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tortas y Burritos Nora (La Güera)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #FFA500 0%, #FF8C00 100%);
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c28 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            border-bottom: 5px solid #FFD700;
+        }
+
+        header h1 {
+            font-size: 3em;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            font-size: 2em;
+            color: #FF4444;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .hero img {
+            max-width: 300px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        section {
+            background: white;
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            color: #2d5016;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 4px solid #FF4444;
+            padding-bottom: 10px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .menu-item {
+            background: linear-gradient(135deg, #FFF8DC 0%, #FFE4B5 100%);
+            padding: 25px;
+            border-radius: 15px;
+            border: 3px solid #4a7c28;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .menu-item h3 {
+            color: #FF4444;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .menu-item p {
+            color: #333;
+            line-height: 1.8;
+            font-size: 1.1em;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #4a7c28 0%, #2d5016 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .contact-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #FFD700;
+        }
+
+        .contact-card p {
+            font-size: 1.2em;
+            line-height: 1.8;
+        }
+
+        .contact-card a {
+            color: #FFD700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        .map-container {
+            margin-top: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c28 100%);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            box-shadow: 0 -4px 15px rgba(0,0,0,0.3);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #FF4444;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.3em;
+            border-radius: 50px;
+            text-decoration: none;
+            margin: 20px 10px;
+            box-shadow: 0 5px 15px rgba(255, 68, 68, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #cc0000;
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 68, 68, 0.6);
+        }
+
+        .icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌮 TORTAS Y BURRITOS 🌯</h1>
+        <h2>NORA (LA GÜERA)</h2>
+        <p style="font-size: 1.3em; margin-top: 15px;">¡Los mejores sabores del norte de Sinaloa!</p>
+    </header>
+
+    <div class="container">
+        <div class="hero">
+            <h2 style="color: #FF4444; border: none;">¡Ordena y Recoge!</h2>
+            <p style="font-size: 1.4em; margin: 20px 0;">Deliciosas tortas y burritos preparados al momento</p>
+            <a href="tel:6871826062" class="cta-button">📞 Llamar Ahora</a>
+            <a href="https://wa.me/526871826062" class="cta-button" style="background: #25D366;">💬 WhatsApp</a>
+        </div>
+
+        <section id="menu">
+            <h2>🍽️ Nuestro Menú</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>🌮 Tortas</h3>
+                    <p>Tortas calientes y deliciosas preparadas con ingredientes frescos. Variedad de carnes y combinaciones al gusto.</p>
+                    <p style="margin-top: 15px;"><strong>Especialidades:</strong></p>
+                    <p>• Torta de Pierna<br>• Torta de Pollo<br>• Torta de Jamón<br>• Torta Especial La Güera</p>
+                </div>
+
+                <div class="menu-item">
+                    <h3>🌯 Burritos</h3>
+                    <p>Burritos estilo Sinaloa, rellenos generosamente con los mejores ingredientes y el sabor casero que te encanta.</p>
+                    <p style="margin-top: 15px;"><strong>Opciones:</strong></p>
+                    <p>• Burrito de Carne Asada<br>• Burrito de Pollo<br>• Burrito de Frijol con Queso<br>• Burrito Mixto</p>
+                </div>
+
+                <div class="menu-item">
+                    <h3>🥤 Bebidas</h3>
+                    <p>Complementa tu comida con nuestras bebidas refrescantes.</p>
+                    <p style="margin-top: 15px;"><strong>Disponibles:</strong></p>
+                    <p>• Refrescos variados<br>• Aguas frescas<br>• Jugos naturales<br>• Café</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>📞 Contacto</h2>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="icon">📱</div>
+                    <h3>Teléfono</h3>
+                    <p><a href="tel:6871826062">687 182 6062</a></p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">¡Llámanos para ordenar!</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="icon">📍</div>
+                    <h3>Ubicación</h3>
+                    <p>Gve. Col. Del Bosque</p>
+                    <p>Central Camionera</p>
+                    <p>Norte de Sinaloa</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="icon">⏰</div>
+                    <h3>Horario</h3>
+                    <p>Lunes a Domingo</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Consulta horarios disponibles al llamar</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ubicacion">
+            <h2>🗺️ Encuéntranos</h2>
+            <p style="text-align: center; font-size: 1.2em; margin-bottom: 20px;">
+                Estamos ubicados en la Central Camionera, Guasave, Col. Del Bosque, Norte de Sinaloa
+            </p>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.8!2d-108.4654!3d25.5614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDMzJzQxLjAiTiAxMDjCsDI3JzU1LjQiVw!5e0!3m2!1ses!2smx!4v1234567890"
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+        <section style="background: linear-gradient(135deg, #FFF8DC 0%, #FFE4B5 100%); text-align: center;">
+            <h2>🌟 ¿Por qué elegirnos?</h2>
+            <div class="menu-grid">
+                <div style="padding: 20px;">
+                    <div style="font-size: 3em;">🥇</div>
+                    <h3 style="color: #2d5016; margin: 15px 0;">Calidad Premium</h3>
+                    <p>Ingredientes frescos y de la mejor calidad en cada preparación</p>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="font-size: 3em;">⚡</div>
+                    <h3 style="color: #2d5016; margin: 15px 0;">Servicio Rápido</h3>
+                    <p>Ordena por teléfono y recoge tu pedido listo para disfrutar</p>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="font-size: 3em;">❤️</div>
+                    <h3 style="color: #2d5016; margin: 15px 0;">Sabor Casero</h3>
+                    <p>Recetas tradicionales con el sazón único de Nora La Güera</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <h3 style="font-size: 2em; margin-bottom: 15px;">Tortas y Burritos Nora (La Güera)</h3>
+        <p style="font-size: 1.2em;">Central Camionera, Guasave, Sinaloa</p>
+        <p style="font-size: 1.3em; margin-top: 15px;">📞 <a href="tel:6871826062" style="color: #FFD700;">687 182 6062</a></p>
+        <p style="margin-top: 20px; font-size: 1.1em;">© 2025 - ¡El mejor sabor del norte de Sinaloa! 🌮🌯</p>
+    </footer>
+</body>
+</html>
